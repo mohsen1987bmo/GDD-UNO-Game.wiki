@@ -61,5 +61,4 @@ UNO شامل کارت‌های زیر است:
 - امکان Stack کردن +2 و +4 (قابل تنظیم)
 
 ---
-
-🎮 [برگرد به فهرست اصلی GDD](Game-Design-Document-(UNO-Game))
+[ 🎮 [برگرد به فهرست اصلی GDD](Game-Design-Document-(UNO-Game))](https://github.com/mohsen1987bmo/GDD-UNO-Game/wiki/Game%E2%80%90Design%E2%80%90Document%E2%80%90(UNO%E2%80%90Game))
